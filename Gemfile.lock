@@ -159,7 +159,7 @@ GEM
       racc (~> 1.4)
     nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
-    pagy (43.8.16)
+    pagy (43.8.17)
       json
       uri
       yaml
@@ -230,7 +230,7 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.0)
     reline (0.8.0)
       io-console (~> 0.9)
     rspec-core (3.13.7)
@@ -387,7 +387,7 @@ CHECKSUMS
   nokogiri (1.20.0) sha256=7bf9df9f77579df2bb055b9dbf047ab1cdf3a5bc5e4d344f88c0b525959aea9e
   nokogiri (1.20.0-arm64-darwin) sha256=754e5efe015fe36479de7199f6d52d9c4a8fe948307bdb132079bdae74c7a56a
   nokogiri (1.20.0-x86_64-linux-gnu) sha256=541725837c5a65f43346eb557b2df7b4dbb5f30957c8b8d762fdcb2c1e513f56
-  pagy (43.8.16) sha256=71b60c360e0d11afade0818c33d9a11246b2188d88073862d0c67211374696c8
+  pagy (43.8.17) sha256=1ab6240641554e0ef6ba8978ab1cf7b37058ecbfe9a70a29a6cdbb6416794af1
   parallel (2.3.0) sha256=f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
@@ -411,7 +411,7 @@ CHECKSUMS
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
   rbs (4.4.1) sha256=8a2a1d5c601d2e20561d3a9925a9eb8cdca6480fde5b6ed022e4c325cf3c539a
   rdoc (8.2.0) sha256=c5dd59a5bec8d5eb2fda9e1de9fa9613576039ee42eaf73d209e2fb6cc67d70c
-  regexp_parser (2.13.4) sha256=1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b
+  regexp_parser (2.14.0) sha256=60e5a6d8b164c8d679f4526682ebcba51d6c8e2cd0f372d2999885d46704c476
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
   rspec-core (3.13.7) sha256=c64ff16d9788119805cbc6a3f4b6d87cc22417c2d25976a3330de136896b5469
   rspec-expectations (3.13.6) sha256=bf538ca6d367ff5b0d85a87fdb5c0c6038f2cd1308a0eeba07476caa02d22f35
